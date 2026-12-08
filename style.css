@@ -168,7 +168,7 @@ footer>div{
 a.externo::after{
     content:' \1F517'
 }
-@media screen and (max-width:600px) {
+@media screen  {
     header {
         font-size: 30px;
         padding: 30px 15px;
@@ -184,9 +184,6 @@ a.externo::after{
     }
     .video iframe{
         max-height: 400px;
-    }
-    footer>div>ul{
-        max-height: 200px;
     }
     #robo{
         max-height: 200px;
