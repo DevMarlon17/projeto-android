@@ -168,7 +168,7 @@ footer>div{
 a.externo::after{
     content:' \1F517'
 }
-@media screen  {
+@media screen and (max-width:600px) {
     header {
         font-size: 30px;
         padding: 30px 15px;
