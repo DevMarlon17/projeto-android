@@ -1,0 +1,210 @@
+@charset"UTF-8";
+
+body{
+    background-color: rgb(96, 255, 96);
+    margin: 0;
+}
+header{
+   width: 100%;
+    max-width: 3300px;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    background: linear-gradient(to top,rgb(2, 59, 2),rgb(27, 197, 27));
+    text-align: center;
+    margin: -10px auto 0 auto;
+    padding: 46px;
+    box-sizing: border-box;
+    font-size: 50px;
+    box-shadow: 0px 5px 8px black;
+    font-weight: bold;
+}
+header>article{
+    font-size: 20px;
+}
+header>nav{
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    padding-top: 100px;
+    text-align: left;
+    margin-left: -45px;
+    position: relative;
+    top: 45px;
+    margin-right: 70px;
+    display: flex;
+    gap: 1px;
+  
+}
+header>nav>a{
+    color: white;
+    text-decoration: none;
+    box-sizing: border-box;
+    padding: 10px;
+    transition-duration: 1s;
+    border-radius: 5px;
+}
+header>nav>a:hover{
+    background-color: rgb(27, 218, 27);
+    color: rgb(40, 102, 40);
+    
+}
+#robo{
+    width: 500px;
+}
+
+@font-face {
+    font-family: 'idroid';
+    src: url('idroid.otf') format('opentype');
+}
+#h1,#h2,#h23{
+    font-family: 'idroid';
+    color: rgb(10, 128, 10);
+    
+}
+#h1{
+    font-weight: normal;
+    text-align: left;
+    padding-left: 26px;
+    padding-top: 20px;
+}
+#h2{
+    text-align: left;
+    padding-left: 26px;
+    background-image: linear-gradient(to right,rgb(140, 233, 140),transparent);
+    background-position: 14px ;
+    
+}
+#h23{
+    text-align: left;
+    padding-left: 26px;
+    background-image: linear-gradient(to right,rgb(140, 233, 140),transparent);
+    background-position: 14px;
+  
+}
+main{
+    width: 90%;
+    max-width: 1000px;
+    margin: -21px auto 0 auto;
+    text-align: center;
+    background-color: white;
+  
+}
+main>img{
+    max-width: 100%;
+}
+#irina{
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+p{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  margin: 20px 10px;
+  text-indent: 30px;
+  text-align: justify;
+  line-height: 2em;
+  font-size: 1.1em;
+}
+main>p>strong{
+    color: rgb(28, 156, 28);
+    font-weight: bold;
+    padding: 2px 6px;
+}
+p>a{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(28, 156, 28);
+    padding: 2px 6px;
+}
+footer{
+    background-color: white;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius:0px 0px 10px 10px;
+    
+}
+footer>h2{
+    background-color: rgb(27, 150, 27);
+    color: white;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px 10px 0px 0px;
+    width: 100%;
+    max-width: 96%;
+    box-sizing: border-box;
+    
+}
+footer>div>ul{
+    columns: 2;
+    padding-left: 25px;
+    list-style-position: inside;
+    text-align: left;
+    line-height: 1.5;
+}
+
+footer>div>li{
+    padding-left: 0;
+    margin-bottom: 5px;
+}
+footer>div{
+    background-color: rgba(37, 197, 37, 0.541);
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 0px 0px 10px 10px;
+    margin-top: -20px;
+    box-shadow: 3px 3px 7px black;
+}
+a.externo::after{
+    content:' \1F517'
+}
+@media screen and (max-width:600px) {
+    header {
+        font-size: 30px;
+        padding: 30px 15px;
+    }
+    footer>h2{
+        max-width: 90%;
+    }
+  header>nav>a{
+        gap: 5px;
+        margin: 0 auto;
+        margin-bottom: 15px;
+        margin-left: 26px;
+    }
+}
+.video{
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    background-color: rgb(7, 73, 7);
+    padding: 35px;
+    box-sizing: border-box;
+}
+.video iframe{
+    width: 100%;
+    height: 500px;
+    
+}
+.final{
+    text-align: center;
+    background-color: rgb(3, 58, 3);
+    color: white;
+    padding: 10px;
+    margin: 0;
+    font-weight: bold;
+
+}
+div>ul{
+    list-style-type: '\2714\00A0\00A0';
+}
