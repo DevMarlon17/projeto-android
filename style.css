@@ -182,6 +182,15 @@ a.externo::after{
         margin-bottom: 15px;
         margin-left: 26px;
     }
+    .video iframe{
+        max-height: 400px;
+    }
+    footer>div>ul{
+        max-height: 200px;
+    }
+    #robo{
+        max-height: 200px;
+    }
 }
 .video{
     width: 100%;
