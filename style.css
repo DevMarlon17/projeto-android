@@ -177,7 +177,7 @@ a.externo::after{
         max-width: 90%;
     }
   header>nav>a{
-        gap: 5px;
+        gap: 1px;
         margin: 0 auto;
         margin-bottom: 15px;
         margin-left: 26px;
